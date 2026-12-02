@@ -4,10 +4,10 @@
 
 
 
-index = c(1,2,3,4,5,6)
-gender = c("m","f","f","m","f","f")
-age = c(15,20,40,22,35,33)
-depression = c(TRUE,TRUE,FALSE,FALSE,FALSE,TRUE)
+index = c(1:6)
+gender = sample(c("f", "m"), size = 6, replace = TRUE)
+age = sample(15:40, size = 6, replace = TRUE)
+depression = sample(c(TRUE, FALSE), size = 6, replace = TRUE)
 df = data.frame(index, gender,age,depression)
 
 write.csv(df,file = 'C:/Users/לירון/Desktop/לימודים תואר שני/R/subjects.csv')
